@@ -6,13 +6,15 @@
 <link rel="stylesheet" href="styles.css">
 <script defer src="model.js"></script>
 <script defer src="workflow.js"></script>
+<script defer src="program.js"></script>
+<script defer src="program-ui.js"></script>
 <script defer src="app.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="layout">
 <aside class="sidebar">
-<div class="brand"><span class="mark">P</span><div><strong>Partner Hub</strong><small>Services enablement</small></div></div>
+<div class="brand"><span class="mark">P</span><div><strong>Partner Hub</strong><small>OpenAI-focused services concept</small></div></div>
 <div class="org"><span class="avatar">SC</span><div><strong>Summit Consulting</strong><small>Fictional partner workspace</small></div></div>
 <nav aria-label="Workspace"><p class="eyebrow">WORKSPACE</p>
 <button data-view="overview" aria-current="page">◫ &nbsp; Partner overview</button>
@@ -20,16 +22,16 @@
 <button data-view="advisor">✧ &nbsp; Partner advisor</button>
 <button data-view="team">◎ &nbsp; Enablement team</button>
 <button data-view="poc">◇ &nbsp; Proof of concept</button>
-<p class="eyebrow">PLANNED MODULES</p>
-<span class="planned">Learning &amp; certifications</span><span class="planned">Solution library</span><span class="planned">Co-sell &amp; opportunities</span><span class="planned">Customer outcomes</span><p class="eyebrow">VENDOR WORKSPACE</p>
-<button data-view="internal">▥ &nbsp; Internal KPI view</button>
+<p class="eyebrow">PARTNER PROGRAMS</p>
+<button data-view="learning">Learning &amp; competencies</button><button data-view="solutions">Solution library</button><button data-view="tiers">Services tiers</button><button data-view="assigned">Assigned programs</button><button data-view="opportunities">Co-sell &amp; opportunities</button><button data-view="delivery">Customer outcomes</button><p class="eyebrow">VENDOR WORKSPACE</p>
+<button data-view="internal">▥ &nbsp; Internal KPI view</button><button data-view="programs">Program designer</button><button data-view="sales">Field workspace</button>
 </nav>
-<div class="sidebar-bottom"><span class="pill">PORTFOLIO DEMO · V0.3</span><p>Independent portfolio concept</p></div>
+<div class="sidebar-bottom"><span class="pill">PORTFOLIO DEMO · V0.4</span><p>Independent portfolio concept</p></div>
 </aside>
 <div class="workspace">
 <header><span>Partner workspace <span class="muted"> / </span><strong id="crumb">Overview</strong></span><div class="header-actions"><button class="secondary" data-view="team">Your enablement team</button><button class="secondary" data-view="internal">Internal view</button><button class="secondary" id="reset">Reset demo</button></div></header>
 <main id="main" tabindex="-1"><div id="view"></div><p id="announcement" class="sr-only" role="status"></p></main>
-<footer>Illustrative data and proposed program criteria. Not an official OpenAI product. No live AI or customer data.</footer>
+<footer>Illustrative data and proposed program criteria. Independent OpenAI-focused portfolio concept. Not affiliated with or endorsed by OpenAI. No live AI or customer data.</footer>
 </div>
 </div>
 </body></html>

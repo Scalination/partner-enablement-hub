@@ -34,3 +34,6 @@ Open index.html in a modern browser. Browser storage retains demo progress; Rese
 Portfolio demo development. No additional publishing, paid services or changes to Channel Nexus without authorization. Use only fictional data and public research. Separate public program facts from proposals. Browser-local demo state is not secure production storage.
 
 See docs/PRODUCT.md for scope, architecture and acceptance criteria.
+
+## V0.4 — OpenAI-focused concept
+Independent portfolio demonstration using public OpenAI Academy and developer links, illustrative tier progression, competency review, field referrals, co-sell, deployment outcome review, program designer and internal metrics. Not affiliated with OpenAI. All example requirements and records are fictional. No paid APIs or external account integrations.
