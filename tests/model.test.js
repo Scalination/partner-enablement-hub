@@ -1,11 +1,12 @@
 "use strict";
 const assert=require("node:assert/strict");
 const H=require("../model.js");
-assert.equal(H.progress(H.initial).score,40);
-assert.equal(H.progress(H.initial).next.id,"lab");
-assert.equal(H.progress(H.toggle(H.initial,"lab",true)).score,60);
-assert.equal(H.progress(H.toggle(H.initial,"foundations",false)).score,20);
-assert.deepEqual(H.normalize(["lab","lab","unknown"]),["lab"]);
+assert.equal(H.progress(H.initial).score,33);
+assert.equal(H.progress(H.initial).next.id,"poc_scope");
+assert.equal(H.progress(H.toggle(H.initial,"poc_scope",true)).score,50);
+assert.equal(H.progress(H.toggle(H.initial,"poc_scope",true)).next.id,"lab");
+assert.equal(H.progress(H.toggle(H.initial,"foundations",false)).score,17);
+assert.deepEqual(H.normalize(["poc_scope","poc_scope","unknown"]),["poc_scope"]);
 assert.equal(H.progress(H.tasks.map(t=>t.id)).next,null);
 assert.equal(H.progress(H.initial).stages[4].status,"Planned");
-console.log("7 readiness model assertions passed.");
+console.log("8 readiness model assertions passed.");
