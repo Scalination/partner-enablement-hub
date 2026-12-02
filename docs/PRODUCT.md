@@ -23,3 +23,11 @@ Five equally weighted demonstration milestones. Completion percentage is complet
 
 ## Future scope
 Competency evidence review, role-based learning, solution accelerators, co-sell opportunity matching, delivery health and outcomes, vendor administration, portfolio tour. Program rules must be explicitly labeled proposals unless verified from public materials.
+
+## V0.2 increment — 2026-12-02
+- Dashboard: four summary metrics, calculated readiness ring, six-stage journey, priority actions and contextual advisor.
+- Action details: suggested owners, effort, sample evidence and intended outcomes. No actual evidence upload or approval.
+- State model extracted to model.js; existing V0.1 browser storage key retained.
+- Deliver and Measure stages are visibly planned. Tier is an illustrative fixed Select example, not earned by completing demo tasks.
+- QA: seven assertions executed against the fetched model and seven mocked-document interface smoke checks passed (initial overview, completion, persistence, navigation, planned stages, advisor, reset). Actual browser rendering, keyboard and responsive viewport QA remain pending. Node regression script included.
+- No deployment or paid integration. Review branch only until accepted.
