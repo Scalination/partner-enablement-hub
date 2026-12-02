@@ -7,14 +7,16 @@ Turn services partner enablement into measurable delivery readiness, commercial 
 
 **Enable → Validate → Commercialize → Deploy → Measure**
 
-## V0.1 scope
-- Responsive partner portal with a working overview and guided readiness workflow.
+## V0.2 scope
+- Responsive partner overview with readiness ring, four summary metrics and six-stage activation journey.
+- Filterable milestone action plan, expandable illustrative evidence, suggested owner and effort.
+- Context-driven rule-based advisor with navigation to the recommended milestone.
 - Fictional consulting partner, action plan and transparent readiness calculation.
 - Vendor program administrator perspective planned.
 - Simulated advisor; no live AI, credentials, paid APIs, customer records or external services.
 
 ## Run locally
-Open index.html in a modern browser. Browser storage retains demo progress; Reset demo restores the baseline. No build or install required.
+Open index.html in a modern browser. Browser storage retains demo progress; Reset demo restores the baseline. No build or install required. For the optional regression test, run `node tests/model.test.js` with Node.js installed.
 
 ## Roadmap
 1. Portal foundation and dashboard
