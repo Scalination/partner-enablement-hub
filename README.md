@@ -7,10 +7,11 @@ Turn services partner enablement into measurable delivery readiness, commercial 
 
 **Enable → Validate → Commercialize → Deploy → Measure**
 
-## V0.2 scope
+## V0.2.1 scope
 - Responsive partner overview with readiness ring, four summary metrics and six-stage activation journey.
 - Filterable milestone action plan, expandable illustrative evidence, suggested owner and effort.
 - Context-driven rule-based advisor with navigation to the recommended milestone.
+- Fictional enablement team directory and linked PoC brief spanning Orient, Build, Validate and Activate.
 - Fictional consulting partner, action plan and transparent readiness calculation.
 - Vendor program administrator perspective planned.
 - Simulated advisor; no live AI, credentials, paid APIs, customer records or external services.
@@ -27,6 +28,6 @@ Open index.html in a modern browser. Browser storage retains demo progress; Rese
 6. Accessibility, testing and portfolio release
 
 ## Governance
-Private development. No publishing, paid services or changes to Channel Nexus without authorization. Use only fictional data and public research. Separate public program facts from proposals. Browser-local demo state is not secure production storage.
+Portfolio demo development. No additional publishing, paid services or changes to Channel Nexus without authorization. Use only fictional data and public research. Separate public program facts from proposals. Browser-local demo state is not secure production storage.
 
 See docs/PRODUCT.md for scope, architecture and acceptance criteria.
