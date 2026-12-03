@@ -1,0 +1,21 @@
+"use strict";
+const assert=require("node:assert/strict"),P=require("../program.js");
+let s=P.seed();const ctx={foundation:true};
+const run=(a,d)=>{const r=P.transition(s,a,d,ctx);assert.equal(r.ok,true,r.error);s=r.state};
+assert.equal(P.courses.length,8);
+assert.equal(P.transition(s,"refer",{id:"mfg"},ctx).ok,false);
+assert.equal(P.transition(s,"learn",{id:"rag",evidence:"Fictional learning reflection",answer:"1",attest:"on"},ctx).ok,false);
+function competency(id,answer){run("learn",{id,evidence:"Fictional learning reflection",answer,attest:"on"});assert.equal(P.transition(s,"learningCheck",{id},ctx).ok,false);run("learningReview",{id,approve:true});run("learningCheck",{id});}
+competency("rag","0");competency("codex","0");
+assert.equal(P.transition(s,"refer",{id:"mfg"},{foundation:false}).ok,false);
+run("refer",{id:"mfg"});assert.equal(P.metrics(s).pipeline,180000);run("accept",{id:"mfg"});run("win",{id:"mfg",evidence:"Fictional signed customer agreement"});
+assert.equal(P.metrics(s).pipeline,0);assert.equal(P.metrics(s).won,1);
+assert.equal(P.transition(s,"deploy",{id:"mfg",evidence:"Synthetic test results and customer adoption report",adoption:"101",attest:"on"},ctx).ok,false);
+run("deploy",{id:"mfg",evidence:"Synthetic test results and customer adoption report",adoption:"80",attest:"on"});run("deliveryReview",{id:"mfg",approve:true});
+assert.equal(P.metrics(s).deployments,1);assert.equal(P.metrics(s).adoption,80);assert.equal(P.qualify(s,true),true);
+run("tierRequest",{});run("tierReview",{approve:true});assert.equal(s.tier,"Advanced");
+run("programCreate",{title:"Research workshop",type:"Research meeting",prompt:"Record fictional scope and next steps"});
+assert.equal(P.transition(s,"programCheck",{id:"custom-1"},ctx).ok,false);
+run("programSubmit",{id:"custom-1",evidence:"Fictional meeting evidence and follow-up"});run("programReview",{id:"custom-1",approve:false});run("programSubmit",{id:"custom-1",evidence:"Revised fictional evidence and follow-up"});run("programReview",{id:"custom-1",approve:true});run("programCheck",{id:"custom-1"});assert.equal(P.metrics(s).custom,1);
+assert.equal(P.metrics(P.load(JSON.parse(JSON.stringify(s)))).custom,1);
+console.log("Program workflow regression checks passed.");
